@@ -70,24 +70,14 @@
         }
 
         .brand {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            color: var(--deep);
-            font-weight: 900;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
+            display: block;
         }
 
         .brand img {
             display: block;
-            width: 76px;
+            width: clamp(96px, 15vw, 150px);
             height: auto;
             filter: drop-shadow(0 12px 22px rgba(32, 20, 74, 0.16));
-        }
-
-        .brand span {
-            font-size: clamp(1.25rem, 3vw, 2.05rem);
         }
 
         main {
@@ -240,9 +230,8 @@
 <body>
     <div class="site">
         <header aria-label="Groove Oasis header">
-            <div class="brand" aria-label="Groove Oasis logo">
-                <img src="assets/groove-oasis-symbol.png" alt="" aria-hidden="true">
-                <span>Groove Oasis</span>
+            <div class="brand">
+                <img src="assets/groove-oasis-symbol.png" alt="Groove Oasis">
             </div>
         </header>
 
