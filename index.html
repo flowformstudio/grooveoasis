@@ -56,34 +56,13 @@
         .site {
             min-height: 100vh;
             display: grid;
-            grid-template-rows: auto 1fr auto;
-        }
-
-        header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-            width: min(1120px, calc(100% - 40px));
-            margin: 0 auto;
-            padding: 24px 0;
-        }
-
-        .brand {
-            display: block;
-        }
-
-        .brand img {
-            display: block;
-            width: clamp(96px, 15vw, 150px);
-            height: auto;
-            filter: drop-shadow(0 12px 22px rgba(32, 20, 74, 0.16));
+            grid-template-rows: 1fr auto;
         }
 
         main {
             width: min(1120px, calc(100% - 40px));
             margin: 0 auto;
-            padding: 34px 0 52px;
+            padding: 58px 0 52px;
         }
 
         .hero {
@@ -92,6 +71,14 @@
             align-items: end;
             gap: clamp(28px, 5vw, 76px);
             min-height: calc(100vh - 186px);
+        }
+
+        .hero-logo {
+            display: block;
+            width: clamp(124px, 18vw, 190px);
+            height: auto;
+            margin: 0 0 22px;
+            filter: drop-shadow(0 16px 26px rgba(32, 20, 74, 0.2));
         }
 
         h1 {
@@ -187,13 +174,8 @@
         }
 
         @media (max-width: 820px) {
-            header {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
             main {
-                padding-top: 12px;
+                padding-top: 28px;
             }
 
             .hero {
@@ -206,7 +188,6 @@
         }
 
         @media (max-width: 520px) {
-            header,
             main,
             footer {
                 width: min(100% - 28px, 1120px);
@@ -229,15 +210,10 @@
 </head>
 <body>
     <div class="site">
-        <header aria-label="Groove Oasis header">
-            <div class="brand">
-                <img src="assets/groove-oasis-symbol.png" alt="Groove Oasis">
-            </div>
-        </header>
-
         <main>
             <section class="hero" aria-labelledby="page-title">
                 <div>
+                    <img class="hero-logo" src="assets/groove-oasis-symbol.png" alt="Groove Oasis">
                     <h1 id="page-title">Groove Oasis</h1>
                     <p class="intro">
                         Find your rhythm in the dust with a Burning Man camp for shade seekers, sunrise dancers,
